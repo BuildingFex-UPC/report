@@ -5827,7 +5827,7 @@ Para el Sprint 3 se mantuvieron los aspectos de trabajo del Sprint 2 y se agrega
 
 ![Sprint Backlog 3](img/sprint3-backlog.png)
 
-**URL del tablero:** (https://trello.com/invite/b/6b0c487487368eab9866218c/ATTIc94f6eee6e7659002416822382805a9e7EB70B53/buildingfex-sprint3)
+**URL del tablero:** (https://trello.com/b/yrV4VGnK/buildingfex-sprint3)
 
 <table>
   <tr><th colspan="2">Sprint #</th><th colspan="6">Sprint 3</th></tr>
@@ -5880,7 +5880,9 @@ Durante el Sprint 3 se agregaron las reglas y el estado de mantenimiento de las 
 | BuildingFex-UPC/FrontEnd-Residente | main | 4378ac9 | feat(legal): Términos y Condiciones obligatorios al crear la cuenta | - | 24/11/2026 |
 | BuildingFex-UPC/FrontEnd-Residente | main | 2c50490 | fix(build): sube AGP a 9.1.1 para cumplir el minimo del Flutter stable en CI | - | 24/11/2026 |
 | BuildingFex-UPC/LandingPage | main | c2b86fb | feat: redirige los botones Empezar a Firebase App Distribution y actualiza el video del equipo | - | 27/11/2026 |
-| BuildingFex-UPC/FrontEnd-Administrador | develop | COMMIT_US30 | feat(dashboard): delinquency evolution chart (US30) | - | 29/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | develop | 0eea47a | Add files via upload (US30: gráfico de evolución de la morosidad) | - | 29/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | develop | e23bc9e | Add files via upload (US30: textos del gráfico) | - | 29/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | develop | ce84b74 | Add files via upload (US30: pruebas unitarias) | - | 29/11/2026 |
 
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
