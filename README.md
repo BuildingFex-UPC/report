@@ -6011,7 +6011,7 @@ En comparación con el Sprint 2, más integrantes aportaron funcionalidades comp
 
 ### 4.3. Validation Interviews
 
-En esta sección se documentan las actividades de validación ejecutadas con usuarios reales pertenecientes a nuestros dos segmentos objetivo. El propósito es evaluar la usabilidad, claridad y propuesta de valor tanto de la Landing Page como de los prototipos navegables de la aplicación web de **BuildingFex**, garantizando que el sistema provea estrictamente el servicio sin flujos de asistencia innecesarios que desvíen la atención del usuario.
+En esta sección se documentan las actividades de validación ejecutadas con usuarios reales pertenecientes a nuestros dos segmentos objetivo. El propósito es evaluar la usabilidad, claridad y propuesta de valor tanto de la Landing Page como de las aplicaciones móviles de **BuildingFex** (aplicación del administrador en Kotlin con Jetpack Compose y aplicación del residente en Flutter, instaladas mediante Firebase App Distribution), garantizando que el sistema provea estrictamente el servicio sin flujos de asistencia innecesarios que desvíen la atención del usuario.
 
 #### 4.3.1. Diseño de entrevistas
 
@@ -6035,6 +6035,8 @@ En esta sección se documentan las actividades de validación ejecutadas con usu
 * **Escenarios de Demostración (User Flows):**
   * **Dashboard y Finanzas:** Se proyectará el panel principal del residente, navegando hacia el detalle de la deuda y simulando el flujo exacto de la pasarela de pago.
   * **Servicios:** Se mostrará en pantalla el calendario visual, seleccionando una fecha para el "GYM" y generando el código QR de acceso.
+  * **Reservas y mantenimiento:** Se intentará reservar un horario ya ocupado y un área común en mantenimiento, para comprobar que la aplicación muestra los horarios reservados e impide la reserva.
+  * **Notificaciones:** Se registrará una incidencia y se mostrará la campana con el contador de no leídas y el aviso que recibe el residente cuando la incidencia es resuelta.
 
 * **Preguntas realizadas:**
 * 1. Después de ver la aplicación, ¿crees que BuildingFlex te ayudaría a reducir la morosidad y a cobrar las cuotas de mantenimiento de manera más sencilla?
@@ -6047,6 +6049,8 @@ En esta sección se documentan las actividades de validación ejecutadas con usu
 * 8. ¿Qué aspecto de la aplicación te gustó más?
 * 9. ¿Qué mejorarías o agregarías para que sea más intuitiva para vecinos de mayor edad o con poca experiencia digital?
 * 10. ¿Recomendarías BuildingFlex a juntas directivas de otros condominios? ¿Por qué?
+* 11. ¿Te resultó claro el aviso cuando intentaste reservar un horario ocupado o un área en mantenimiento?
+* 12. ¿Las notificaciones sobre el estado de tus incidencias te evitarían escribir o llamar a la administración para preguntar por ellas?
 
 ---
 
@@ -6054,7 +6058,9 @@ En esta sección se documentan las actividades de validación ejecutadas con usu
 
 * **Objetivo de Validación:** Medir la percepción de eficiencia técnica al visualizar la gestión de volúmenes operativos, el alta de nuevos usuarios y la asignación de mantenimiento.
 * **Escenarios de Demostración (User Flows):**
-  * **Panel de Control:** Se mostrará el dashboard con los datos más relevantes para el administrador.
+  * **Panel de Control:** Se mostrará el dashboard con los datos más relevantes para el administrador, incluyendo el resumen de reservas del día y próximas, y el gráfico de evolución de la morosidad de los últimos 6 meses.
+  * **Áreas comunes:** Se configurarán las reglas de un área común y se cambiará su estado a mantenimiento.
+  * **Notificaciones:** Se mostrará la campana con el contador de no leídas y el detalle de las notificaciones generadas al registrar o resolver una incidencia.
   * **Gestión Avanzada:** Se ejecutará frente al usuario el registro manual de un nuevo residente en la plataforma, asignando sus datos y unidad correspondiente para actualizar el directorio del condominio además de la creación de espacios públicos.
   * **Registro de residentes:** Se mostrará el proceso para permitir que los residentes creen sus cuentas en la plataforma a través del enlace de invitación del administrador.
   * **Importación:** Se presentará la opción para subir archivos administrativos a la plataforma.
@@ -6076,6 +6082,9 @@ En esta sección se documentan las actividades de validación ejecutadas con usu
 * 7. ¿Qué funcionalidad te parece la más crítica o valiosa para acelerar el proceso de integración (*onboarding*) de un nuevo edificio a tu cartera?
 * 8. ¿Qué mejorarías o qué integración (ej. pasarelas de pago, bancos) considerarías indispensable para que la herramienta sea aún más práctica en tu operativa diaria?
 * 9. ¿Estarías dispuesto a contratar BuildingFlex bajo un modelo de suscripción mensual en soles (PEN) para administrar las propiedades a tu cargo? ¿Por qué?
+* 10. ¿El gráfico de evolución de la morosidad y el resumen de reservas te dan la información que necesitas para tomar decisiones sobre el edificio? ¿Qué dato agregarías?
+* 11. ¿Te resulta útil poner un área común en mantenimiento desde la aplicación para que los residentes no puedan reservarla?
+
 ---
 <div style="page-break-after: always;"></div>
 
@@ -6143,7 +6152,7 @@ A continuación, se detalla el registro de las sesiones de validación realizada
 | **Screenshot** | ![Entrevista Carlos Chang](img/validacion6-carlos.png) |
 | **Resumen de Apreciaciones** | Carlos percibe que el formulario para el registro manual de nuevos inquilinos es mucho más claro y seguro frente al uso tradicional de hojas de Excel, un método que él considera un riesgo constante de errores operativos. Valora que el sistema le permita asignar directamente la unidad y los datos del residente, actualizando el directorio al instante, lo que le brinda una mayor tranquilidad y un control absoluto sobre la información del condominio.El entrevistado resalta la rapidez en la transición entre las distintas pantallas, como al momento de pasar del panel general al módulo de incidencias. Menciona que, en su rol de administrador, suele saltar de un tema a otro constantemente durante el día, por lo que una interfaz que responde de inmediato y sin pantallas de carga le permite trabajar a su propio ritmo con una herramienta que se siente directa y eficiente.Respecto al flujo para el despacho de incidencias, Carlos lo califica como perfecto por ir directo al grano. Aprecia que el sistema omita pasos intermedios burocráticos o módulos destinados a brindar asistencia y guiar al vecino, permitiendo que la gestión se enfoque pura y exclusivamente en visualizar la falla reportada, asignar a un proveedor técnico y ejecutar el servicio. Subraya que este nivel de automatización y practicidad es exactamente lo que busca para poder escalar su negocio. |
 
-### 4.3.3. Evaluaciones según heurísticas
+#### 4.3.3. Evaluaciones según heurísticas
 
 Esta sección presenta el proceso de evaluación de la experiencia propuesta para BuildingFex a partir de las sesiones de validación realizadas. La evaluación considera principios de **usabilidad, arquitectura de información e inclusive design**, tomando como referencia las principales pantallas de la Landing Page y de la aplicación móvil desarrolladas durante el Sprint 1.
 
