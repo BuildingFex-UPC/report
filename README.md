@@ -5790,8 +5790,6 @@ En los Web Services se registraron 19 commits durante el Sprint 2: Alejandro Jav
 
 Los analíticos muestran que en este Sprint todos los integrantes aportaron código a los productos, cumpliendo el acuerdo de la retrospectiva del Sprint 1. Sin embargo, la mayor parte de los commits sigue concentrada en el líder técnico, Alejandro Jave Chang, debido a que la separación de la aplicación en dos productos requirió reconstruir gran parte de las pantallas; para el siguiente Sprint el equipo buscará repartir de forma más equilibrada las tareas de las aplicaciones móviles.
 
-### 4.3. Validation Interviews
-
 #### 4.2.3. Sprint 3
 
 En esta sección se registra el avance del equipo BuildingFex durante el Sprint 3. Durante este periodo se incorporó un nuevo bounded context de notificaciones en los Web Services y en ambas aplicaciones móviles, se agregaron reglas y estado de mantenimiento a las áreas comunes, se ampliaron los gráficos del dashboard del administrador (resumen de reservas y evolución de la morosidad), se mejoró la accesibilidad y la seguridad de las aplicaciones, y se automatizó su distribución mediante Firebase App Distribution.
@@ -5982,6 +5980,9 @@ Durante el Sprint 3 los Web Services continuaron desplegados en Render y la Land
 
 _Por completar al cierre del Sprint._
 
+### 4.3. Validation Interviews
+
+En esta sección se documentan las actividades de validación ejecutadas con usuarios reales pertenecientes a nuestros dos segmentos objetivo. El propósito es evaluar la usabilidad, claridad y propuesta de valor tanto de la Landing Page como de los prototipos navegables de la aplicación web de **BuildingFex**, garantizando que el sistema provea estrictamente el servicio sin flujos de asistencia innecesarios que desvíen la atención del usuario.
 
 #### 4.3.1. Diseño de entrevistas
 
