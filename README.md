@@ -5827,7 +5827,7 @@ Para el Sprint 3 se mantuvieron los aspectos de trabajo del Sprint 2 y se agrega
 
 ![Sprint Backlog 3](img/sprint3-backlog.png)
 
-**URL del tablero:** (https://trello.com/b/yrV4VGnK/buildingfex-sprint3)
+**URL del tablero:** https://trello.com/b/yrV4VGnK/buildingfex-sprint3
 
 <table>
   <tr><th colspan="2">Sprint #</th><th colspan="6">Sprint 3</th></tr>
