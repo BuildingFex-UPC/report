@@ -5976,7 +5976,12 @@ Durante el Sprint 3 los Web Services continuaron desplegados en Render y la Land
 
 **Capturas de Firebase App Distribution:**
 
-![Distribución de las aplicaciones con Firebase App Distribution](img/sprint3-firebase.png)
+<p align="center">
+  <img src="img/sprint3-firebase-admin.png" alt="Firebase App Distribution – BuildingFex Admin" width="420"/>
+  <img src="img/sprint3-firebase.png" alt="Firebase App Distribution – BuildingFex Residente" width="420"/>
+</p>
+
+En ambas aplicaciones se observan las versiones generadas automáticamente desde GitHub en cada merge de develop a main ("Build automático desde GitHub").
 
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
 
