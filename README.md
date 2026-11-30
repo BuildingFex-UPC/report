@@ -5846,7 +5846,7 @@ Para el Sprint 3 se mantuvieron los aspectos de trabajo del Sprint 2 y se agrega
       <td>T06</td><td>Gráfico de evolución de la morosidad</td><td>Agregar al dashboard del administrador un gráfico de los últimos 6 meses con el monto facturado y el monto en mora por mes, y la tasa de morosidad del último mes.</td><td>4</td><td>Suteau, Antonin</td><td>Done</td></tr>
   <tr><td>T07</td><td>Pruebas unitarias de la US30</td><td>Verificar el cálculo de la morosidad por mes: periodo de 6 meses, cuotas impagas vencidas, cuotas aún no vencidas y tasa del último mes.</td><td>2</td><td>Suteau, Antonin</td><td>Done</td></tr>
   <tr><td>US08</td><td>Exportar reportes en PDF</td>
-      <td>T08</td><td>Exportación de reportes financieros</td><td>Permitir exportar los reportes financieros del edificio en formato PDF desde la app del administrador.</td><td>5</td><td>Hermoza Quispe, Jude Alessandro</td><td>In-Process</td></tr>
+      <td>T08</td><td>Exportación de reportes financieros</td><td>Permitir exportar los reportes financieros del edificio en formato PDF desde la app del administrador.</td><td>5</td><td>Hermoza Quispe, Jude Alessandro</td><td>Done</td></tr>
   <tr><td rowspan="3">-</td><td rowspan="3">Tareas técnicas</td>
       <td>T09</td><td>Distribución con Firebase App Distribution</td><td>Configurar la integración continua para distribuir las builds de ambas aplicaciones con Firebase App Distribution en cada merge a main.</td><td>4</td><td>Jave Chang, Alejandro Manuel</td><td>Done</td></tr>
   <tr><td>T10</td><td>Términos y Condiciones</td><td>Hacer obligatoria la aceptación de los Términos y Condiciones al registrarse en ambas aplicaciones.</td><td>2</td><td>Jave Chang, Alejandro Manuel</td><td>Done</td></tr>
@@ -5985,7 +5985,29 @@ En ambas aplicaciones se observan las versiones generadas automáticamente desde
 
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
 
-_Por completar al cierre del Sprint._
+A continuación se presentan los analíticos de colaboración de GitHub (Insights) de cada repositorio al cierre del Sprint 3.
+
+**Web Services – https://github.com/BuildingFex-UPC/BackEnd**
+
+![Insights Web Services – Contributors](img/sprint3-insights-backend.png)
+
+**Aplicación del administrador – https://github.com/BuildingFex-UPC/FrontEnd-Administrador**
+
+![Insights App Administrador – Contributors](img/sprint3-insights-admin.png)
+
+**Aplicación del residente – https://github.com/BuildingFex-UPC/FrontEnd-Residente**
+
+![Insights App Residente – Contributors](img/sprint3-insights-residente.png)
+
+**Landing Page – https://github.com/BuildingFex-UPC/LandingPage**
+
+![Insights Landing Page – Contributors](img/sprint3-insights-landing.png)
+
+**Interpretación de los analíticos**
+
+En los Web Services se registraron 4 commits durante el Sprint 3: Mathias Javier Murillo (3) implementó el bounded context de notificaciones, su disparo al reportar o resolver una incidencia y sus pruebas unitarias, trabajo realizado en pareja con Danitza Heredia; y Alejandro Jave Chang (1) agregó las reglas y el estado de mantenimiento de las áreas comunes. En la aplicación del administrador se registraron 11 commits: Alejandro Jave Chang (5) agregó las reglas de las áreas, el resumen de reservas, la seguridad de red, los Términos y Condiciones y la distribución con Firebase; Mathias Javier Murillo (3) agregó las notificaciones con sus pruebas; y Antonin Suteau (3) implementó el gráfico de evolución de la morosidad de la US30 con sus pruebas unitarias. En la aplicación del residente se registraron 10 commits: Alejandro Jave Chang (7) agregó las reglas de las áreas, las mejoras de accesibilidad, los Términos y Condiciones y la distribución con Firebase, y Mathias Javier Murillo (3) agregó las notificaciones. En la Landing Page, Alejandro Jave Chang (1) redirigió los botones "Empezar" a Firebase App Distribution.
+
+En comparación con el Sprint 2, más integrantes aportaron funcionalidades completas con sus pruebas, como las notificaciones y la evolución de la morosidad. Sin embargo, el líder técnico sigue concentrando la mayor parte de los commits, y la exportación de reportes en PDF (US08) quedó en proceso al cierre del Sprint, por lo que se priorizará en el siguiente Sprint.
 
 ### 4.3. Validation Interviews
 
