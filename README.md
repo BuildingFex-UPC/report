@@ -230,6 +230,10 @@ Evidencias de colaboración y participación del equipo para la entrega AV1:
         <b>AV1:</b> Investigué y apliqué conceptos de arquitectura e integración técnica mediante API Web Services (sección 2.5), además de la estructuración de maquetación y diseño de interfaces con HTML y CSS. Esto me permitió actualizar mis competencias técnicas y asegurar una correcta solución de software para el proyecto.
         <br><br>
         <b>TP1:</b> Investigué y apliqué conceptos avanzados de UX/UI mediante la elaboración de wireframes y mockups de la aplicación móvil, así como el modelado de la arquitectura e interacciones del sistema a través de diagramas clave. Esto me permitió fortalecer mis competencias en diseño de soluciones móviles y documentación técnica para el proyecto.
+        <br><br>
+        <b>AV2:</b> Profundicé en la implementación y consumo de servicios RESTful junto con la gestión de estado en el entorno móvil, trasladando los prototipos de interfaz a componentes funcionales integrados con el backend. Esto me permitió consolidar mis conocimientos en arquitectura cliente-servidor y desarrollo de aplicaciones móviles.
+        <br><br>
+        <b>TB2:</b> Actualicé mis conocimientos en aseguramiento de calidad de software mediante la aplicación de estándares de accesibilidad móvil (Material Design y Human Interface Guidelines), validación de flujos funcionales y cumplimiento de requisitos legales dentro de las aplicaciones. Además, reforcé el uso de flujos colaborativos con GitFlow y revisión de pruebas automatizadas para garantizar la estabilidad en la entrega final.
     </td>
     <td rowspan="5">
         <b>AV1:</b> Como equipo, aplicamos distintas técnicas y herramientas en el proyecto, lo que nos permitió actualizar nuestros conocimientos, mejorar nuestra formación profesional y reforzar el desarrollo del software.
@@ -270,6 +274,10 @@ Evidencias de colaboración y participación del equipo para la entrega AV1:
         <b>AV1:</b> Identifiqué la necesidad de profundización en el desarrollo e integración de servicios web y lógica frontend. Asumí un aprendizaje autónomo para consolidar el diseño de interfaces y la comunicación de datos, reconociendo que la actualización continua es clave para responder a los estándares del proyecto.
         <br><br>
         <b>TP1:</b> Reconocí la importancia de profundizar de forma autónoma en metodologías de diseño UX/UI para dispositivos móviles y estándares de modelado visual mediante diagramas. Esto me impulsó a investigar mejores prácticas para estructurar wireframes, mockups y flujos de arquitectura, asegurando que la solución responda de manera óptima a las necesidades del usuario y del proyecto.
+        <br><br>
+        <b>AV2:</b> Comprendí la necesidad de mantener una actualización técnica constante al articular el diseño de experiencia de usuario con la implementación real en código móvil y la comunicación con APIs. Este proceso evidenció que el aprendizaje continuo resulta indispensable para adaptar los requerimientos funcionales a las restricciones técnicas de cada plataforma.
+        <br><br>
+        <b>TB2:</b> Reconocí que el desarrollo de software moderno exige incorporar de manera permanente prácticas de calidad, accesibilidad, cumplimiento normativo y automatización de entregas (CI/CD). Contrastar el producto final con estándares internacionales de interfaz y criterios de validación reforzó mi compromiso con la mejora continua y la rigurosidad técnica.
     </td>
     <td rowspan="5">
         <b>AV1:</b> Trabajar en equipo es clave porque nos permite compartir ideas, resolver problemas en conjunto y obtener mejores resultados en el proyecto.
@@ -304,7 +312,6 @@ Evidencias de colaboración y participación del equipo para la entrega AV1:
 </table>
 
 <div style="page-break-after: always;"></div>
-
 ## Objetivos SMART
 
 En esta sección, cada integrante del equipo de desarrollo presenta su plan de desarrollo profesional individual enfocado en el crecimiento continuo tras la culminación de sus estudios universitarios. Cada plan incluye al menos dos objetivos formulados bajo el marco SMART (*Specific, Measurable, Attainable, Relevant, Time-bound*), estableciendo metas concretas, medibles y orientadas a consolidar su desempeño profesional en la industria del software y la tecnología.
