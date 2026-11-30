@@ -5887,6 +5887,7 @@ Durante el Sprint 3 se agregaron las reglas y el estado de mantenimiento de las 
 | BuildingFex-UPC/FrontEnd-Residente | main | 4378ac9 | feat(legal): Términos y Condiciones obligatorios al crear la cuenta | - | 24/11/2026 |
 | BuildingFex-UPC/FrontEnd-Residente | main | 2c50490 | fix(build): sube AGP a 9.1.1 para cumplir el minimo del Flutter stable en CI | - | 24/11/2026 |
 | BuildingFex-UPC/LandingPage | main | c2b86fb | feat: redirige los botones Empezar a Firebase App Distribution y actualiza el video del equipo | - | 27/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | develop | b8b86f6 | feat(finances): export financial report as PDF (US08) | - | 29/11/2026 |
 | BuildingFex-UPC/FrontEnd-Administrador | develop | 0eea47a | Add files via upload (US30: gráfico de evolución de la morosidad) | - | 29/11/2026 |
 | BuildingFex-UPC/FrontEnd-Administrador | develop | e23bc9e | Add files via upload (US30: textos del gráfico) | - | 29/11/2026 |
 | BuildingFex-UPC/FrontEnd-Administrador | develop | ce84b74 | Add files via upload (US30: pruebas unitarias) | - | 29/11/2026 |
@@ -6012,13 +6013,13 @@ A continuación se presentan los analíticos de colaboración de GitHub (Insight
 
 **Interpretación de los analíticos**
 
-En los Web Services se registraron 4 commits durante el Sprint 3: Mathias Javier Murillo (3) implementó el bounded context de notificaciones, su disparo al reportar o resolver una incidencia y sus pruebas unitarias, trabajo realizado en pareja con Danitza Heredia; y Alejandro Jave Chang (1) agregó las reglas y el estado de mantenimiento de las áreas comunes. En la aplicación del administrador se registraron 11 commits: Alejandro Jave Chang (5) agregó las reglas de las áreas, el resumen de reservas, la seguridad de red, los Términos y Condiciones y la distribución con Firebase; Mathias Javier Murillo (3) agregó las notificaciones con sus pruebas; y Antonin Suteau (3) implementó el gráfico de evolución de la morosidad de la US30 con sus pruebas unitarias. En la aplicación del residente se registraron 10 commits: Alejandro Jave Chang (7) agregó las reglas de las áreas, las mejoras de accesibilidad, los Términos y Condiciones y la distribución con Firebase, y Mathias Javier Murillo (3) agregó las notificaciones. En la Landing Page, Alejandro Jave Chang (1) redirigió los botones "Empezar" a Firebase App Distribution.
+En los Web Services se registraron 4 commits durante el Sprint 3: Mathias Javier Murillo (3) implementó el bounded context de notificaciones, su disparo al reportar o resolver una incidencia y sus pruebas unitarias, trabajo realizado en pareja con Danitza Heredia; y Alejandro Jave Chang (1) agregó las reglas y el estado de mantenimiento de las áreas comunes. En la aplicación del administrador se registraron 12 commits: Alejandro Jave Chang (5) agregó las reglas de las áreas, el resumen de reservas, la seguridad de red, los Términos y Condiciones y la distribución con Firebase; Mathias Javier Murillo (3) agregó las notificaciones con sus pruebas; Antonin Suteau (3) implementó el gráfico de evolución de la morosidad de la US30 con sus pruebas unitarias; y Jude Hermoza Quispe (1) agregó la exportación del reporte financiero en PDF (US08). En la aplicación del residente se registraron 10 commits: Alejandro Jave Chang (7) agregó las reglas de las áreas, las mejoras de accesibilidad, los Términos y Condiciones y la distribución con Firebase, y Mathias Javier Murillo (3) agregó las notificaciones. En la Landing Page, Alejandro Jave Chang (1) redirigió los botones "Empezar" a Firebase App Distribution.
 
-En comparación con el Sprint 2, más integrantes aportaron funcionalidades completas con sus pruebas, como las notificaciones y la evolución de la morosidad. Sin embargo, el líder técnico sigue concentrando la mayor parte de los commits, y la exportación de reportes en PDF (US08) quedó en proceso al cierre del Sprint, por lo que se priorizará en el siguiente Sprint.
+En comparación con el Sprint 2, más integrantes aportaron funcionalidades completas con sus pruebas, como las notificaciones, la evolución de la morosidad y la exportación en PDF, y todos los integrantes con User Stories asignadas cerraron sus tareas al final del Sprint. Sin embargo, el líder técnico sigue concentrando la mayor parte de los commits, por lo que el equipo buscará repartir de forma más equilibrada el desarrollo de las aplicaciones móviles.
 
 ### 4.3. Validation Interviews
 
-En esta sección se documentan las actividades de validación ejecutadas con usuarios reales pertenecientes a nuestros dos segmentos objetivo. El propósito es evaluar la usabilidad, claridad y propuesta de valor tanto de la Landing Page como de los prototipos navegables de la aplicación web de **BuildingFex**, garantizando que el sistema provea estrictamente el servicio sin flujos de asistencia innecesarios que desvíen la atención del usuario.
+En esta sección se documentan las actividades de validación ejecutadas con usuarios reales pertenecientes a nuestros dos segmentos objetivo. El propósito es evaluar la usabilidad, claridad y propuesta de valor tanto de la Landing Page como de las aplicaciones móviles de **BuildingFex** (aplicación del administrador en Kotlin con Jetpack Compose y aplicación del residente en Flutter, instaladas mediante Firebase App Distribution), garantizando que el sistema provea estrictamente el servicio sin flujos de asistencia innecesarios que desvíen la atención del usuario.
 
 #### 4.3.1. Diseño de entrevistas
 
@@ -6042,6 +6043,8 @@ En esta sección se documentan las actividades de validación ejecutadas con usu
 * **Escenarios de Demostración (User Flows):**
   * **Dashboard y Finanzas:** Se proyectará el panel principal del residente, navegando hacia el detalle de la deuda y simulando el flujo exacto de la pasarela de pago.
   * **Servicios:** Se mostrará en pantalla el calendario visual, seleccionando una fecha para el "GYM" y generando el código QR de acceso.
+  * **Reservas y mantenimiento:** Se intentará reservar un horario ya ocupado y un área común en mantenimiento, para comprobar que la aplicación muestra los horarios reservados e impide la reserva.
+  * **Notificaciones:** Se registrará una incidencia y se mostrará la campana con el contador de no leídas y el aviso que recibe el residente cuando la incidencia es resuelta.
 
 * **Preguntas realizadas:**
 * 1. Después de ver la aplicación, ¿crees que BuildingFlex te ayudaría a reducir la morosidad y a cobrar las cuotas de mantenimiento de manera más sencilla?
@@ -6054,6 +6057,8 @@ En esta sección se documentan las actividades de validación ejecutadas con usu
 * 8. ¿Qué aspecto de la aplicación te gustó más?
 * 9. ¿Qué mejorarías o agregarías para que sea más intuitiva para vecinos de mayor edad o con poca experiencia digital?
 * 10. ¿Recomendarías BuildingFlex a juntas directivas de otros condominios? ¿Por qué?
+* 11. ¿Te resultó claro el aviso cuando intentaste reservar un horario ocupado o un área en mantenimiento?
+* 12. ¿Las notificaciones sobre el estado de tus incidencias te evitarían escribir o llamar a la administración para preguntar por ellas?
 
 ---
 
@@ -6061,7 +6066,9 @@ En esta sección se documentan las actividades de validación ejecutadas con usu
 
 * **Objetivo de Validación:** Medir la percepción de eficiencia técnica al visualizar la gestión de volúmenes operativos, el alta de nuevos usuarios y la asignación de mantenimiento.
 * **Escenarios de Demostración (User Flows):**
-  * **Panel de Control:** Se mostrará el dashboard con los datos más relevantes para el administrador.
+  * **Panel de Control:** Se mostrará el dashboard con los datos más relevantes para el administrador, incluyendo el resumen de reservas del día y próximas, y el gráfico de evolución de la morosidad de los últimos 6 meses.
+  * **Áreas comunes:** Se configurarán las reglas de un área común y se cambiará su estado a mantenimiento.
+  * **Notificaciones:** Se mostrará la campana con el contador de no leídas y el detalle de las notificaciones generadas al registrar o resolver una incidencia.
   * **Gestión Avanzada:** Se ejecutará frente al usuario el registro manual de un nuevo residente en la plataforma, asignando sus datos y unidad correspondiente para actualizar el directorio del condominio además de la creación de espacios públicos.
   * **Registro de residentes:** Se mostrará el proceso para permitir que los residentes creen sus cuentas en la plataforma a través del enlace de invitación del administrador.
   * **Importación:** Se presentará la opción para subir archivos administrativos a la plataforma.
@@ -6083,6 +6090,9 @@ En esta sección se documentan las actividades de validación ejecutadas con usu
 * 7. ¿Qué funcionalidad te parece la más crítica o valiosa para acelerar el proceso de integración (*onboarding*) de un nuevo edificio a tu cartera?
 * 8. ¿Qué mejorarías o qué integración (ej. pasarelas de pago, bancos) considerarías indispensable para que la herramienta sea aún más práctica en tu operativa diaria?
 * 9. ¿Estarías dispuesto a contratar BuildingFlex bajo un modelo de suscripción mensual en soles (PEN) para administrar las propiedades a tu cargo? ¿Por qué?
+* 10. ¿El gráfico de evolución de la morosidad y el resumen de reservas te dan la información que necesitas para tomar decisiones sobre el edificio? ¿Qué dato agregarías?
+* 11. ¿Te resulta útil poner un área común en mantenimiento desde la aplicación para que los residentes no puedan reservarla?
+
 ---
 <div style="page-break-after: always;"></div>
 
@@ -6150,7 +6160,20 @@ A continuación, se detalla el registro de las sesiones de validación realizada
 | **Screenshot** | ![Entrevista Carlos Chang](img/validacion6-carlos.png) |
 | **Resumen de Apreciaciones** | Carlos percibe que el formulario para el registro manual de nuevos inquilinos es mucho más claro y seguro frente al uso tradicional de hojas de Excel, un método que él considera un riesgo constante de errores operativos. Valora que el sistema le permita asignar directamente la unidad y los datos del residente, actualizando el directorio al instante, lo que le brinda una mayor tranquilidad y un control absoluto sobre la información del condominio.El entrevistado resalta la rapidez en la transición entre las distintas pantallas, como al momento de pasar del panel general al módulo de incidencias. Menciona que, en su rol de administrador, suele saltar de un tema a otro constantemente durante el día, por lo que una interfaz que responde de inmediato y sin pantallas de carga le permite trabajar a su propio ritmo con una herramienta que se siente directa y eficiente.Respecto al flujo para el despacho de incidencias, Carlos lo califica como perfecto por ir directo al grano. Aprecia que el sistema omita pasos intermedios burocráticos o módulos destinados a brindar asistencia y guiar al vecino, permitiendo que la gestión se enfoque pura y exclusivamente en visualizar la falla reportada, asignar a un proveedor técnico y ejecutar el servicio. Subraya que este nivel de automatización y practicidad es exactamente lo que busca para poder escalar su negocio. |
 
-### 4.3.3. Evaluaciones según heurísticas
+**Entrevista 8**
+
+| Campo | Detalle |
+| :--- | :--- |
+| **Nombres y Apellidos** | Nataly Sandoval |
+| **Edad** | 22 |
+| **Distrito** | Lince |
+| **Perfil** | Administradora encargada del área administrativa de una inmobiliaria que gestiona un condominio |
+| **URL del Video** | [upc-pre-202620-1acc0238-4939-BuildingFex-validation-nataly-tb2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318220_upc_edu_pe/IQBvuykVHii8RoPGFfKap5ULAaTATg9xu_kBkvrdHk2U-_s) |
+| **Timing y Duración** | Inicio: 00:00 / Duración: 16:38 |
+| **Screenshot** | ![Entrevista Nataly Sandoval](img/validacion-nataly.png) |
+| **Resumen de Apreciaciones** | Nataly Sandoval administra un condominio en Lince y gestiona todo desde el smartphone: registra el estado de las viviendas en Excel y se comunica con los vecinos solo por WhatsApp. Tras recorrer la Landing Page, consideró que BuildingFex es un programa bastante completo, porque hoy los comunicados y los cobros le toman mucho tiempo: debe avisar uno por uno a los inquilinos que no pagan en la fecha fijada. En la app del administrador recorrió el dashboard, residentes, áreas comunes, finanzas, reservas, incidencias, ayuda a residentes, recaudación y ajustes. Señaló que las notificaciones le servirían para saber cuándo tiene una visita para mostrar un departamento. Preguntó si la mora del 5% se aplica por día o sobre el total, y le pareció adecuado que la tasa sea configurable. Valoró las gráficas de ingresos, egresos y morosidad como una forma más visual de llevar las cuentas, y el módulo de gastos para decidir si sube la renta según el consumo de luz y agua. Sobre los planes de suscripción, preguntó qué pasaría con un condominio de más de 80 departamentos, y se le explicó que existe un plan personalizado. Afirmó que los comunicados y el registro de incidencias le ayudarían mucho, porque los reportes se pierden entre los mensajes de WhatsApp y del correo, y algunos inquilinos se han mudado porque sus incidencias no se resolvieron. Indicó que la aplicación mejoraría la coordinación del equipo y que lo más valioso para ella es la comunicación con los residentes, las incidencias, el registro de pagos y la gráfica del dashboard, que le serviría para su reporte económico mensual. |
+
+#### 4.3.3. Evaluaciones según heurísticas
 
 Esta sección presenta el proceso de evaluación de la experiencia propuesta para BuildingFex a partir de las sesiones de validación realizadas. La evaluación considera principios de **usabilidad, arquitectura de información e inclusive design**, tomando como referencia las principales pantallas de la Landing Page y de la aplicación móvil desarrolladas durante el Sprint 1.
 
