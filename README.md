@@ -263,7 +263,7 @@ Evidencias de colaboración y participación del equipo para la entrega AV1:
   </tr>
   <tr>
     <td>Antonin Suteau</td>
-        <td><b>AV1:</b> He aprendido cómo se desarrolla un proyecto académico en Perú y he utilizado por primera vez GitHub, lo que me permitirá, más adelante en mis estudios, llevar a cabo proyectos en grupo.<br><br><b>TB1:</b> En la elaboración de la sección 4.2.1 (Sprint 1) actualicé mis conocimientos sobre el marco de trabajo Scrum: Sprint Planning, Sprint Goal, Sprint Backlog y matriz de líderes y colaboradores. Aprendí a redactar pruebas de aceptación en lenguaje Gherkin bajo el enfoque BDD, a documentar y probar Web Services con Swagger (OpenAPI) utilizando autenticación JWT, y a ejecutar la aplicación móvil en Android Studio con un emulador. Además, identifiqué y corregí un error de configuración en la documentación Swagger del backend.<br><br><b>AV2:</b> Implementé la US32 en las dos aplicaciones móviles: en la del administrador (Kotlin con Jetpack Compose) agregué un panel de horarios reservados por área y fecha, y en la del residente (Flutter) mostré siempre los horarios ocupados al reservar. Así aprendí a trabajar con dos frameworks distintos que consumen la misma API. También completé el Sprint 2 del informe (secciones 4.2.2.3, 4.2.2.4, 4.2.2.7 y 4.2.2.8) y agregué la US32 al Product Backlog.</td>
+        <td><b>AV1:</b> He aprendido cómo se desarrolla un proyecto académico en Perú y he utilizado por primera vez GitHub, lo que me permitirá, más adelante en mis estudios, llevar a cabo proyectos en grupo.<br><br><b>TB1:</b> En la elaboración de la sección 4.2.1 (Sprint 1) actualicé mis conocimientos sobre el marco de trabajo Scrum: Sprint Planning, Sprint Goal, Sprint Backlog y matriz de líderes y colaboradores. Aprendí a redactar pruebas de aceptación en lenguaje Gherkin bajo el enfoque BDD, a documentar y probar Web Services con Swagger (OpenAPI) utilizando autenticación JWT, y a ejecutar la aplicación móvil en Android Studio con un emulador. Además, identifiqué y corregí un error de configuración en la documentación Swagger del backend.<br><br><b>AV2:</b> Implementé la US32 en las dos aplicaciones móviles: en la del administrador (Kotlin con Jetpack Compose) agregué un panel de horarios reservados por área y fecha, y en la del residente (Flutter) mostré siempre los horarios ocupados al reservar. Así aprendí a trabajar con dos frameworks distintos que consumen la misma API. También completé el Sprint 2 del informe (secciones 4.2.2.3, 4.2.2.4, 4.2.2.7 y 4.2.2.8) y agregué la US32 al Product Backlog.<br><br><b>TB2:</b> Implementé la US30 en la aplicación del administrador: un gráfico en el dashboard que compara, para los últimos seis meses, el monto facturado con el monto en mora y muestra la tasa de morosidad del último mes. Para ello agrupé los recibos por mes de vencimiento y escribí cuatro pruebas unitarias del cálculo. También redacté la sección del Sprint 3 del informe (4.2.3) a partir de los commits reales del equipo y armé su tablero en Trello.</td>
   </tr>
 
   <!-- ================= CRITERIO 2 ================= -->
@@ -307,7 +307,7 @@ Evidencias de colaboración y participación del equipo para la entrega AV1:
   </tr>
   <tr>
     <td>Antonin Suteau</td>
-        <td><b>AV1:</b> Me he dado cuenta de que mi grupo va mucho más adelantado que yo en esta asignatura. Por eso tengo que reforzar mis conocimientos y adquirir unos conocimientos básicos mínimos sobre la materia para no perjudicar a mi grupo.<br><br><b>TB1:</b> Durante este Sprint reconocí que necesitaba aprender de forma autónoma herramientas que no conocía, como Android Studio, Trello, Swagger y la grabación de videos de navegación del producto. También comprendí la importancia de aplicar Conventional Commits y GitFlow para que el trabajo de cada integrante quede registrado. Las entrevistas de validación con usuarios reales me mostraron que es necesario seguir aprendiendo a escuchar al usuario para mejorar el producto.<br><br><b>AV2:</b> Al no conocer Flutter, tuve que entender por mi cuenta cómo estaba organizado el código del residente antes de modificarlo. También aprendí a trabajar con ramas feature y Pull Requests desde la web de GitHub, y me di cuenta de que todavía tengo que mejorar en el uso de Conventional Commits, porque al principio olvidé el prefijo en algunos mensajes.</td>
+        <td><b>AV1:</b> Me he dado cuenta de que mi grupo va mucho más adelantado que yo en esta asignatura. Por eso tengo que reforzar mis conocimientos y adquirir unos conocimientos básicos mínimos sobre la materia para no perjudicar a mi grupo.<br><br><b>TB1:</b> Durante este Sprint reconocí que necesitaba aprender de forma autónoma herramientas que no conocía, como Android Studio, Trello, Swagger y la grabación de videos de navegación del producto. También comprendí la importancia de aplicar Conventional Commits y GitFlow para que el trabajo de cada integrante quede registrado. Las entrevistas de validación con usuarios reales me mostraron que es necesario seguir aprendiendo a escuchar al usuario para mejorar el producto.<br><br><b>AV2:</b> Al no conocer Flutter, tuve que entender por mi cuenta cómo estaba organizado el código del residente antes de modificarlo. También aprendí a trabajar con ramas feature y Pull Requests desde la web de GitHub, y me di cuenta de que todavía tengo que mejorar en el uso de Conventional Commits, porque al principio olvidé el prefijo en algunos mensajes.<br><br><b>TB2:</b> En este último sprint comprobé que ya podía avanzar más rápido con Kotlin y con GitHub que al inicio del curso. También aprendí que depender de servicios gratuitos, como la base de datos de Render, puede bloquear al equipo cerca de una entrega, y que conviene anticipar esos riesgos.</td>
   </tr>
 </table>
 
@@ -5797,13 +5797,228 @@ En los Web Services se registraron 19 commits durante el Sprint 2: Alejandro Jav
 
 Los analíticos muestran que en este Sprint todos los integrantes aportaron código a los productos, cumpliendo el acuerdo de la retrospectiva del Sprint 1. Sin embargo, la mayor parte de los commits sigue concentrada en el líder técnico, Alejandro Jave Chang, debido a que la separación de la aplicación en dos productos requirió reconstruir gran parte de las pantallas; para el siguiente Sprint el equipo buscará repartir de forma más equilibrada las tareas de las aplicaciones móviles.
 
+#### 4.2.3. Sprint 3
+
+En esta sección se registra el avance del equipo BuildingFex durante el Sprint 3. Durante este periodo se incorporó un nuevo bounded context de notificaciones en los Web Services y en ambas aplicaciones móviles, se agregaron reglas y estado de mantenimiento a las áreas comunes, se ampliaron los gráficos del dashboard del administrador (resumen de reservas y evolución de la morosidad), se mejoró la accesibilidad y la seguridad de las aplicaciones, y se automatizó su distribución mediante Firebase App Distribution.
+
+##### 4.2.3.1. Sprint Planning 3
+
+| Sprint # | Sprint 3 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| Date | 22-11-2026 |
+| Time | 08:00 PM |
+| Location | Reunión virtual vía Google Meet |
+| Prepared By | Suteau, Antonin |
+| Attendees (to planning meeting) | Javier Murillo, Mathias / Hermoza Quispe, Jude Alessandro / Jave Chang, Alejandro Manuel / Heredia Hoyos, Danitza Ivonne / Suteau, Antonin |
+| Sprint 2 Review Summary | En el Sprint 2 se completaron las User Stories planificadas (13 Story Points): la aplicación móvil se separó en una aplicación para el administrador (Kotlin con Jetpack Compose) y otra para el residente (Flutter), se impidieron las reservas solapadas (US18), se mostraron los horarios reservados en ambas aplicaciones (US32) y se integró el pago de cuotas con Mercado Pago Checkout Pro en entorno sandbox (US03). |
+| Sprint 2 Retrospective Summary | Funcionó bien que cada integrante subiera sus propias tareas en ramas feature con Pull Request, y que las nuevas funcionalidades incluyeran pruebas unitarias. Como mejoras, el equipo identificó que los commits seguían concentrados en el líder técnico, que la base de datos gratuita de Render generó interrupciones del servicio y que la instalación de las aplicaciones dependía de compilarlas en Android Studio. Se acordó repartir las User Stories entre todos los integrantes, acompañar cada funcionalidad con sus pruebas y distribuir las aplicaciones con Firebase App Distribution. |
+| **Sprint Goal & User Stories** | |
+| Sprint 3 Goal | **Our focus is on** mantener informados a los residentes mediante notificaciones y darle al administrador más control sobre las áreas comunes y la situación financiera del edificio.<br>**We believe it delivers** a los residentes la tranquilidad de saber cuándo se registra o resuelve su incidencia, y al administrador una visión clara de las reservas y de la evolución de la morosidad.<br>**This will be confirmed when** un residente recibe en su aplicación una notificación cuando su incidencia es resuelta, no puede reservar un área en mantenimiento, y el administrador ve en su dashboard el resumen de reservas y la evolución mensual de la morosidad. |
+| Sprint 3 Velocity | 34 |
+| Sum of Story Points | 25 |
+
+##### 4.2.3.2. Aspect Leaders and Collaborators
+
+Para el Sprint 3 se mantuvieron los aspectos de trabajo del Sprint 2 y se agregaron dos nuevos a partir de las User Stories seleccionadas: **Notificaciones** y **Dashboard y Reportes**. Cada aspecto cuenta con un líder (L), responsable de coordinar su avance, revisar los Pull Requests y asegurar su integración, y con uno o más colaboradores (C) que participan en su implementación.
+
+| Team Member (Last Name, First Name) | GitHub Username | Web Services y Despliegue | App Administrador | App Residente | Notificaciones | Dashboard y Reportes | Documentación |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Javier Murillo, Mathias | K1ngHulk | C | C | C | L | - | - |
+| Hermoza Quispe, Jude Alessandro | JvnnDev | - | - | - | - | C | C |
+| Jave Chang, Alejandro Manuel | alejandro202312510 | L | L | L | - | C | C |
+| Heredia Hoyos, Danitza Ivonne | UDnTzh | - | - | C | C | - | C |
+| Suteau, Antonin | antoninsuteau | - | C | - | - | L | L |
+
+##### 4.2.3.3. Sprint Backlog 3
+
+![Sprint Backlog 3](img/sprint3-backlog.png)
+
+**URL del tablero:** https://trello.com/b/yrV4VGnK/buildingfex-sprint3
+
+<table>
+  <tr><th colspan="2">Sprint #</th><th colspan="6">Sprint 3</th></tr>
+  <tr><th colspan="2">User Story</th><th colspan="6">Work-Item / Task</th></tr>
+  <tr><th>Id</th><th>Title</th><th>Id</th><th>Title</th><th>Description</th><th>Estimation (Hours)</th><th>Assigned To</th><th>Status</th></tr>
+  <tr><td>US19</td><td>Configurar reglas y mantenimiento de áreas comunes</td>
+      <td>T01</td><td>Reglas y estado de mantenimiento</td><td>Agregar reglas y estado de mantenimiento a las áreas comunes en los Web Services, permitir configurarlos desde la app del administrador y bloquear las reservas de un área en mantenimiento en la app del residente.</td><td>6</td><td>Jave Chang, Alejandro Manuel</td><td>Done</td></tr>
+  <tr><td>US26</td><td>Dashboard de cobranza y reservas</td>
+      <td>T02</td><td>Resumen de reservas en el dashboard</td><td>Mostrar en el dashboard del administrador las reservas del día y las próximas reservas.</td><td>4</td><td>Jave Chang, Alejandro Manuel</td><td>Done</td></tr>
+  <tr><td rowspan="2">US22</td><td rowspan="2">Notificación de incidencias</td>
+      <td>T03</td><td>Bounded context de notificaciones</td><td>Implementar en los Web Services el dominio, la persistencia y la API REST de notificaciones, y generar una notificación cuando se registra o se resuelve una incidencia.</td><td>8</td><td>Javier Murillo, Mathias / Heredia Hoyos, Danitza Ivonne</td><td>Done</td></tr>
+  <tr><td>T04</td><td>Notificaciones en la app del administrador</td><td>Agregar la capa de datos de notificaciones y una campana con contador de no leídas y diálogo de detalle en la app del administrador.</td><td>4</td><td>Javier Murillo, Mathias / Heredia Hoyos, Danitza Ivonne</td><td>Done</td></tr>
+  <tr><td>US25</td><td>Notificaciones en la app del residente</td>
+      <td>T05</td><td>Notificaciones en la app del residente</td><td>Mostrar en la app del residente el contador de notificaciones, la hoja modal con el detalle y el aviso de incidencia resuelta.</td><td>5</td><td>Javier Murillo, Mathias / Heredia Hoyos, Danitza Ivonne</td><td>Done</td></tr>
+  <tr><td rowspan="2">US30</td><td rowspan="2">Evolución de morosidad</td>
+      <td>T06</td><td>Gráfico de evolución de la morosidad</td><td>Agregar al dashboard del administrador un gráfico de los últimos 6 meses con el monto facturado y el monto en mora por mes, y la tasa de morosidad del último mes.</td><td>4</td><td>Suteau, Antonin</td><td>Done</td></tr>
+  <tr><td>T07</td><td>Pruebas unitarias de la US30</td><td>Verificar el cálculo de la morosidad por mes: periodo de 6 meses, cuotas impagas vencidas, cuotas aún no vencidas y tasa del último mes.</td><td>2</td><td>Suteau, Antonin</td><td>Done</td></tr>
+  <tr><td>US08</td><td>Exportar reportes en PDF</td>
+      <td>T08</td><td>Exportación de reportes financieros</td><td>Permitir exportar los reportes financieros del edificio en formato PDF desde la app del administrador.</td><td>5</td><td>Hermoza Quispe, Jude Alessandro</td><td>Done</td></tr>
+  <tr><td rowspan="3">-</td><td rowspan="3">Tareas técnicas</td>
+      <td>T09</td><td>Distribución con Firebase App Distribution</td><td>Configurar la integración continua para distribuir las builds de ambas aplicaciones con Firebase App Distribution en cada merge a main.</td><td>4</td><td>Jave Chang, Alejandro Manuel</td><td>Done</td></tr>
+  <tr><td>T10</td><td>Términos y Condiciones</td><td>Hacer obligatoria la aceptación de los Términos y Condiciones al registrarse en ambas aplicaciones.</td><td>2</td><td>Jave Chang, Alejandro Manuel</td><td>Done</td></tr>
+  <tr><td>T11</td><td>Accesibilidad y seguridad</td><td>Mejorar el contraste, la semántica y el tema oscuro de la app del residente, y bloquear el tráfico HTTP sin cifrar en la app del administrador.</td><td>3</td><td>Jave Chang, Alejandro Manuel</td><td>Done</td></tr>
+</table>
+
+##### 4.2.3.4. Development Evidence for Sprint Review
+
+Durante el Sprint 3 se agregaron las reglas y el estado de mantenimiento de las áreas comunes (US19), el resumen de reservas (US26) y la evolución de la morosidad (US30) en el dashboard del administrador, el bounded context de notificaciones en los Web Services y en ambas aplicaciones (US22 y US25), la aceptación obligatoria de los Términos y Condiciones, mejoras de accesibilidad y seguridad, y la distribución de las aplicaciones con Firebase App Distribution.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| BuildingFex-UPC/BackEnd | main | f5c1d5f | feat(social-spaces): add rules and maintenance status to common areas (US19) | - | 12/11/2026 |
+| BuildingFex-UPC/BackEnd | main | c873d47 | feat(notifications): implement notifications bounded context domain, persistence and REST API | - | 23/11/2026 |
+| BuildingFex-UPC/BackEnd | main | cc6bc7d | feat(incidents): trigger notifications on incident report and resolution | - | 23/11/2026 |
+| BuildingFex-UPC/BackEnd | main | 853c567 | test(notifications): add unit tests for incident notification triggers and read status | - | 23/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | main | ef4a51d | feat: space rules and maintenance (US19) + dashboard reservations summary (US26) | - | 12/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | main | 89c4d38 | fix(security): bloquea trafico HTTP cleartext con networkSecurityConfig | - | 21/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | main | fce2bc8 | feat(notifications): add notifications data layer and domain use cases for admin | - | 23/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | main | 813f1e9 | feat(shell): add notification bell with unread badge and dialog in admin app | - | 23/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | main | c4cbf8d | test(notifications): add unit tests for admin notification mappings and defaults | - | 23/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | main | 4609f6c | ci: distribuye builds debug a Firebase App Distribution en cada merge a main | - | 24/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | main | 86bd52c | feat(legal): Términos y Condiciones obligatorios en el registro admin | - | 24/11/2026 |
+| BuildingFex-UPC/FrontEnd-Residente | main | 90024bf | feat(spaces): show area rules and block reservations under maintenance (US19) | - | 12/11/2026 |
+| BuildingFex-UPC/FrontEnd-Residente | main | a076c05 | fix(a11y/theme): Semantics en UI compartida y tema oscuro del sistema | - | 21/11/2026 |
+| BuildingFex-UPC/FrontEnd-Residente | main | 83de53d | fix(contrast/a11y): tonos legibles por tema y tests de accesibilidad | - | 21/11/2026 |
+| BuildingFex-UPC/FrontEnd-Residente | main | d3a8f62 | feat(notifications): implement notifications model, repository and reactive controller | - | 23/11/2026 |
+| BuildingFex-UPC/FrontEnd-Residente | main | ed6b448 | feat(shell): display notification badge, modal sheet and resolved incident alert | - | 23/11/2026 |
+| BuildingFex-UPC/FrontEnd-Residente | main | 95b78c5 | test(notifications): add unit tests for notification parsing and controller state | - | 23/11/2026 |
+| BuildingFex-UPC/FrontEnd-Residente | main | 2be2a52 | ci: distribuye builds debug a Firebase App Distribution en cada merge a main | - | 24/11/2026 |
+| BuildingFex-UPC/FrontEnd-Residente | main | 4378ac9 | feat(legal): Términos y Condiciones obligatorios al crear la cuenta | - | 24/11/2026 |
+| BuildingFex-UPC/FrontEnd-Residente | main | 2c50490 | fix(build): sube AGP a 9.1.1 para cumplir el minimo del Flutter stable en CI | - | 24/11/2026 |
+| BuildingFex-UPC/LandingPage | main | c2b86fb | feat: redirige los botones Empezar a Firebase App Distribution y actualiza el video del equipo | - | 27/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | develop | 0eea47a | Add files via upload (US30: gráfico de evolución de la morosidad) | - | 29/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | develop | e23bc9e | Add files via upload (US30: textos del gráfico) | - | 29/11/2026 |
+| BuildingFex-UPC/FrontEnd-Administrador | develop | ce84b74 | Add files via upload (US30: pruebas unitarias) | - | 29/11/2026 |
+
+##### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+Las pruebas disponibles en los repositorios al cierre del Sprint 3 son:
+
+- **BuildingFex-UPC/BackEnd** (.NET): proyecto `BuildingFex.Api.Tests` con `IncidentNotificationTests` (US22), `SocialSpaceMaintenanceTests` (US19) y las pruebas de Mercado Pago (`MercadoPagoServiceTests`, `MercadoPagoControllerTests` y `MercadoPagoWebhookValidatorTests`), además del script de integración `tests/reservations_integration.py` (US18).
+- **BuildingFex-UPC/FrontEnd-Administrador** (Kotlin): `DelinquencyEvolutionTest` (US30), `NotificationsTest` (US22), `SpaceMaintenanceTest` (US19), `ReservedSchedulesTest` (US32), `DepartmentNumberTest`, `PayoutScheduleTest` y `ExampleUnitTest`.
+- **BuildingFex-UPC/FrontEnd-Residente** (Flutter): `notifications_test.dart` (US25), `spaces_models_test.dart` (US19), `a11y_theme_test.dart`, `finance_test.dart`, `invite_codes_test.dart`, `reservation_rules_test.dart` y `widget_test.dart`.
+
+**Resultados de ejecución:** las 27 pruebas unitarias de la aplicación del administrador se ejecutaron en Android Studio con resultado satisfactorio (27 de 27). Entre ellas se encuentran las 4 pruebas de `DelinquencyEvolutionTest`, que verifican que el gráfico cubre los últimos 6 meses, que una cuota impaga cuyo vencimiento ya pasó se cuenta como morosa, que una cuota que aún no vence no se cuenta como morosa y que la tasa de morosidad se calcula sobre el último mes con cuotas facturadas.
+
+![Pruebas unitarias de la aplicación del administrador](img/sprint3-unit-tests.png)
+
+**Acceptance Tests**
+
+```gherkin
+Feature: US30 - Evolución de morosidad
+  Como administrador
+  quiero ver la evolución mensual de la morosidad en un gráfico
+  para identificar tendencias
+
+  Scenario: Cuotas impagas después de su vencimiento
+    Given en octubre se facturaron 2 cuotas de S/ 300 con vencimiento el 05-10-2026
+    And una de ellas sigue impaga el 20-11-2026
+    When el administrador abre el dashboard
+    Then el gráfico muestra en octubre S/ 600 facturados y S/ 300 en mora
+
+  Scenario: Cuota que aún no vence
+    Given una cuota impaga de S/ 300 vence el 30-11-2026
+    When el administrador abre el dashboard el 20-11-2026
+    Then la cuota se cuenta como facturada en noviembre
+    And no se cuenta como morosa
+
+  Scenario: Tasa de morosidad del último mes
+    Given en el último mes con cuotas se facturaron S/ 400 y S/ 300 siguen en mora
+    When el administrador abre el dashboard
+    Then el sistema muestra "Morosidad del último mes: 75%"
+```
+
+```gherkin
+Feature: US22 - Notificación de incidencias
+  Como residente
+  quiero recibir una notificación cuando cambie el estado de mi incidencia
+  para estar informado
+
+  Scenario: Incidencia resuelta
+    Given el residente reportó una incidencia
+    When el administrador marca la incidencia como resuelta
+    Then el residente recibe una notificación en su aplicación
+    And el contador de notificaciones no leídas aumenta en 1
+
+  Scenario: Marcar notificaciones como leídas
+    Given el residente tiene notificaciones no leídas
+    When abre la lista de notificaciones y las marca como leídas
+    Then el contador de notificaciones no leídas vuelve a 0
+```
+
+##### 4.2.3.6. Execution Evidence for Sprint Review
+
+Al cierre del Sprint 3 los productos están disponibles en los siguientes enlaces:
+
+- **Landing Page:** https://buildingfex.vercel.app/ (el botón "Empezar" lleva a la descarga de la aplicación en Firebase App Distribution)
+- **Web Services (Swagger UI):** https://backend-1-lgr7.onrender.com/swagger
+
+**Capturas de ejecución de la aplicación del administrador:**
+
+En el dashboard el administrador consulta ahora el resumen de reservas del día y las próximas reservas (US26) y el nuevo gráfico de evolución de la morosidad de los últimos 6 meses (US30), que compara el monto facturado con el monto en mora y muestra la tasa de morosidad del último mes. La campana de la barra superior indica las notificaciones no leídas (US22).
+
+<p align="center">
+  <img src="img/sprint3-app-dashboard.png" alt="Dashboard del administrador" width="250"/>
+  <img src="img/sprint3-app-morosidad.png" alt="Evolución de la morosidad (US30)" width="250"/>
+</p>
+
+##### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+Los Web Services continúan documentados con OpenAPI mediante Swagger UI. Durante el Sprint 3 se incorporó el bounded context **Notifications** y se modificaron los siguientes endpoints:
+
+- `GET /notifications`: lista las notificaciones del usuario autenticado.
+- `GET /notifications/unread-count`: devuelve la cantidad de notificaciones no leídas.
+- `PATCH /notifications/{id}/read`: marca una notificación como leída.
+- `POST /notifications/read-all`: marca todas las notificaciones como leídas.
+- `POST` y `PATCH /socialSpaces`: ahora admiten las reglas de uso y el estado de mantenimiento del área común (US19).
+
+**Documentación desplegada (Swagger UI):** https://backend-1-lgr7.onrender.com/swagger
+
+![Swagger UI del Sprint 3](img/sprint3-swagger.png)
+
+##### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 3 los Web Services continuaron desplegados en Render y la Landing Page en Vercel. Como novedad, se configuró la integración continua de las dos aplicaciones móviles para generar una build y distribuirla automáticamente con **Firebase App Distribution** en cada merge a la rama main, y los botones "Empezar" de la Landing Page se redirigieron a esa distribución para que los usuarios puedan instalar la aplicación sin compilarla.
+
+**Capturas de Firebase App Distribution:**
+
+<p align="center">
+  <img src="img/sprint3-firebase-admin.png" alt="Firebase App Distribution – BuildingFex Admin" width="420"/>
+  <img src="img/sprint3-firebase.png" alt="Firebase App Distribution – BuildingFex Residente" width="420"/>
+</p>
+
+En ambas aplicaciones se observan las versiones generadas automáticamente desde GitHub en cada merge de develop a main ("Build automático desde GitHub").
+
+##### 4.2.3.9. Team Collaboration Insights during Sprint
+
+A continuación se presentan los analíticos de colaboración de GitHub (Insights) de cada repositorio al cierre del Sprint 3.
+
+**Web Services – https://github.com/BuildingFex-UPC/BackEnd**
+
+![Insights Web Services – Contributors](img/sprint3-insights-backend.png)
+
+**Aplicación del administrador – https://github.com/BuildingFex-UPC/FrontEnd-Administrador**
+
+![Insights App Administrador – Contributors](img/sprint3-insights-admin.png)
+
+**Aplicación del residente – https://github.com/BuildingFex-UPC/FrontEnd-Residente**
+
+![Insights App Residente – Contributors](img/sprint3-insights-residente.png)
+
+**Landing Page – https://github.com/BuildingFex-UPC/LandingPage**
+
+![Insights Landing Page – Contributors](img/sprint3-insights-landing.png)
+
+**Interpretación de los analíticos**
+
+En los Web Services se registraron 4 commits durante el Sprint 3: Mathias Javier Murillo (3) implementó el bounded context de notificaciones, su disparo al reportar o resolver una incidencia y sus pruebas unitarias, trabajo realizado en pareja con Danitza Heredia; y Alejandro Jave Chang (1) agregó las reglas y el estado de mantenimiento de las áreas comunes. En la aplicación del administrador se registraron 11 commits: Alejandro Jave Chang (5) agregó las reglas de las áreas, el resumen de reservas, la seguridad de red, los Términos y Condiciones y la distribución con Firebase; Mathias Javier Murillo (3) agregó las notificaciones con sus pruebas; y Antonin Suteau (3) implementó el gráfico de evolución de la morosidad de la US30 con sus pruebas unitarias. En la aplicación del residente se registraron 10 commits: Alejandro Jave Chang (7) agregó las reglas de las áreas, las mejoras de accesibilidad, los Términos y Condiciones y la distribución con Firebase, y Mathias Javier Murillo (3) agregó las notificaciones. En la Landing Page, Alejandro Jave Chang (1) redirigió los botones "Empezar" a Firebase App Distribution.
+
+En comparación con el Sprint 2, más integrantes aportaron funcionalidades completas con sus pruebas, como las notificaciones y la evolución de la morosidad. Sin embargo, el líder técnico sigue concentrando la mayor parte de los commits, y la exportación de reportes en PDF (US08) quedó en proceso al cierre del Sprint, por lo que se priorizará en el siguiente Sprint.
+
 ### 4.3. Validation Interviews
 
 En esta sección se documentan las actividades de validación ejecutadas con usuarios reales pertenecientes a nuestros dos segmentos objetivo. El propósito es evaluar la usabilidad, claridad y propuesta de valor tanto de la Landing Page como de los prototipos navegables de la aplicación web de **BuildingFex**, garantizando que el sistema provea estrictamente el servicio sin flujos de asistencia innecesarios que desvíen la atención del usuario.
-
----
-
-
 
 #### 4.3.1. Diseño de entrevistas
 
